@@ -20,7 +20,8 @@ Project1/
 ├── data/
 │   └── ecommerce_dataset.csv          
 ├── Cleaned_Data/
-│   └── cleaned_ecommerce.csv          
+│   └── cleaned_ecommerce.csv      
+├── images  
 ├── Notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_data_cleaning.ipynb
