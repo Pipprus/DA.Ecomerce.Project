@@ -17,19 +17,24 @@
 ## Структура проекта
 
 Project1/
+├── Cleaned_Data/
+│   └── cleaned_ecommerce.csv   
 ├── data/
 │   └── ecommerce_dataset.csv          
-├── Cleaned_Data/
-│   └── cleaned_ecommerce.csv      
+├── env
 ├── images  
 ├── Notebooks/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_data_cleaning.ipynb
-│   └── 03_visualization.ipynb                    
+│   ├── 03_visualization.ipynb   
+│   └── cleaned_ecommerce.csv                  
 ├── Reports/                           
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+## В папке images находится вся визуализация и дэшборды проекта а в папку Reports все нужные для проекта отчеты, выводы и рекомендации
+
 
 ## Технологии
 
